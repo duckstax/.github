@@ -14,6 +14,8 @@ Thus, Otterbrix can be used to create powerful and flexible analytical platforms
 exchanging asynchronous messages and organizing parallel computations.
 It can also be used to implement various types of applications, such as distributed systems, high-load servers, game servers and others.
 
-- Book club on distributed systems, database engines and AI inference.
+- Weekly book club on distributed systems, database engines and AI inference.
 
-- Follow us on [Telegram](https://t.me/duckstax_channel) for updates.
+- Follow us on [Telegram Channel](https://t.me/duckstax_channel) for updates.
+
+- Join the discussion in [Telegram Group](https://t.me/duckstax).
